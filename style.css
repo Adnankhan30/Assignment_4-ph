@@ -6,8 +6,8 @@
 }
 
 body {
-  background: #f8fafc;          /* light page bg */
-  color: #0f172a;               /* main text */
+  background: #f8fafc;         
+  color: #0f172a;               
 }
 
 /* HEADER */
@@ -29,7 +29,7 @@ header {
 }
 
 .dashboard div {
-  background: #ffffff;          /* card white */
+  background: #ffffff;         
   padding: 20px;
   border-radius: 10px;
   border: 1px solid #e5e7eb;
@@ -84,7 +84,7 @@ header {
 
 /* JOB CARD */
 .job-card {
-  background: #ffffff;          /* light card */
+  background: #ffffff;          
   padding: 20px;
   border-radius: 12px;
   margin-bottom: 20px;

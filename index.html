@@ -6,6 +6,8 @@
     <title>Document</title>
     <!--linkup to css-->
     <link rel="stylesheet" href="./style.css">
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <!-- Tailwind CSS CDN -->
      <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
      <!--dasyui-->
@@ -34,7 +36,158 @@
     </div>
 </div>
     </header>
+    <section class="jobs">
 
+  <div class="jobs-header">
+    <h2>Available Jobs</h2>
+    <span id="jobNumber">8 jobs</span>
+  </div>
+
+  <div class="tabs">
+    <button class="tab active" data-tab="all">All</button>
+    <button class="tab" data-tab="interview">Interview</button>
+    <button class="tab" data-tab="rejected">Rejected</button>
+  </div>
+
+  <!-- ===== JOB CARDS ===== -->
+
+  <div class="job-card" data-status="all">
+    <div class="top">
+      <div>
+        <h3>Mobile First Corp</h3>
+        <p>React Native Developer</p>
+      </div>
+      <button class="delete"><i class="fa-solid fa-trash-can"></i></button>
+    </div>
+    <p class="meta">Remote • Full-time • $130k–175k</p>
+    <span class="badge">NOT APPLIED</span>
+    <p class="desc">Build scalable mobile applications.</p>
+    <div class="actions">
+      <button class="interview">INTERVIEW</button>
+      <button class="rejected">REJECTED</button>
+    </div>
+  </div>
+
+  <div class="job-card" data-status="all">
+    <div class="top">
+      <div>
+        <h3>Webdev agenc</h3>
+        <p>Frontend Developer</p>
+      </div>
+      <button class="delete"><i class="fa-solid fa-trash-can"></i></button>
+    </div>
+    <p class="meta">United kingdom • Part-time • $90k</p>
+    <span class="badge">NOT APPLIED</span>
+    <p class="desc">Develop modern UI using HTML, CSS, and JavaScript.</p>
+    <div class="actions">
+      <button class="interview">INTERVIEW</button>
+      <button class="rejected">REJECTED</button>
+    </div>
+  </div>
+
+  <div class="job-card" data-status="all">
+    <div class="top">
+      <div>
+        <h3>MernTech</h3>
+        <p>Junior Web Developer</p>
+      </div>
+      <button class="delete"><i class="fa-solid fa-trash-can"></i></button>
+    </div>
+    <p class="meta">Dhaka • Full-time • 60k BDT</p>
+    <span class="badge">NOT APPLIED</span>
+    <p class="desc">Work with mern stack.</p>
+    <div class="actions">
+      <button class="interview">INTERVIEW</button>
+      <button class="rejected">REJECTED</button>
+    </div>
+  </div>
+
+  <div class="job-card" data-status="all">
+    <div class="top">
+      <div>
+        <h3>CloudStack</h3>
+        <p>Backend Developer</p>
+      </div>
+      <button class="delete"><i class="fa-solid fa-trash-can"></i></button>
+    </div>
+    <p class="meta">USA • Part-time • $50k</p>
+    <span class="badge">NOT APPLIED</span>
+    <p class="desc">Build secure backend APIs.</p>
+    <div class="actions">
+      <button class="interview">INTERVIEW</button>
+      <button class="rejected">REJECTED</button>
+    </div>
+  </div>
+
+  <div class="job-card" data-status="all">
+    <div class="top">
+      <div>
+        <h3>UI engineer</h3>
+        <p>UI/UX Designer</p>
+      </div>
+      <button class="delete"><i class="fa-solid fa-trash-can"></i></button>
+    </div>
+    <p class="meta">usa • full-time • $20k</p>
+    <span class="badge">NOT APPLIED</span>
+    <p class="desc">Design clean user interfaces.</p>
+    <div class="actions">
+      <button class="interview">INTERVIEW</button>
+      <button class="rejected">REJECTED</button>
+    </div>
+  </div>
+
+  <div class="job-card" data-status="all">
+    <div class="top">
+      <div>
+        <h3>DataStack</h3>
+        <p>Data Analyst</p>
+      </div>
+      <button class="delete"><i class="fa-solid fa-trash-can"></i></button>
+    </div>
+    <p class="meta">Hybrid • Full-time • $90k</p>
+    <span class="badge">NOT APPLIED</span>
+    <p class="desc">Analyze business data and generate insights.</p>
+    <div class="actions">
+      <button class="interview">INTERVIEW</button>
+      <button class="rejected">REJECTED</button>
+    </div>
+  </div>
+
+  <div class="job-card" data-status="all">
+    <div class="top">
+      <div>
+        <h3>Bank security</h3>
+        <p>Cybersecurity Intern</p>
+      </div>
+      <button class="delete"><i class="fa-solid fa-trash-can"></i></button>
+    </div>
+    <p class="meta">Onsite • Internship • $20k</p>
+    <span class="badge">NOT APPLIED</span>
+    <p class="desc">Assist security monitoring and threat analysis.</p>
+    <div class="actions">
+      <button class="interview">INTERVIEW</button>
+      <button class="rejected">REJECTED</button>
+    </div>
+  </div>
+
+  <div class="job-card" data-status="all">
+    <div class="top">
+      <div>
+        <h3>Software Solutions</h3>
+        <p>Software Engineer</p>
+      </div>
+      <button class="delete"><i class="fa-solid fa-trash-can"></i></button>
+    </div>
+    <p class="meta">Dhaka • Full-time • 100k BDT</p>
+    <span class="badge">NOT APPLIED</span>
+    <p class="desc">Work on real-world projects  .</p>
+    <div class="actions">
+      <button class="interview">INTERVIEW</button>
+      <button class="rejected">REJECTED</button>
+    </div>
+  </div>
+
+</section>
 <script src="./script.js"></script>
 </body>
 </html>
